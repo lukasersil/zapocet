@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zápočet"
+  short_description: "Podklady a ověřené výstupy pro univerzitní kurz"
+  default_prompt: "Použij $zapocet: zmapuj podklady kurzu, doplň můj kontext a připrav požadované výstupy včetně kontroly."

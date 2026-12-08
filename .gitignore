@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Osobní kurzy, podklady a výstupy do veřejného balíčku nepatří.
+**/Podklady/
+**/01_Zadani_a_zdroje/
+**/02_Postup_a_overeni/
+**/03_Obsah_prace/
+**/04_Vystupy/
+**/05_Prilohy/
+**/Kontext_studenta.txt
+!examples/Kontext_studenta.txt
+**/README_zapocet.txt
+Zkusebni_kurz/
+typografie.json
+text_typografie.txt
